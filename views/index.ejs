@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Funniest Jokes</title>
+<link rel="stylesheet" type="text/css" href="/styles/main.css">
+<style>
+</style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Click on the button to see the funniest jokes on Earth!</h1>
+
+        <div class="joke-box">
+            <div class="joke-text">
+               <p> <%= joke %> </p>
+           </div>
+        </div>
+
+        <br>
+        <form action="/submit" id="form" method="post">
+            <button class="btn">Click!</button>
+        </form>
+        
+    </div>
+
+</body>
+</html>
